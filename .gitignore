@@ -27,3 +27,8 @@ dist/
 **.h5
 **.npz
 **.pkl
+
+!/examples/outdoor/figures/street_canyon_scene.png
+!/examples/outdoor/figures/street_canyon_delay_doppler.png
+!/examples/outdoor/figures/street_canyon_channel_evolution.png
+!/examples/outdoor/pics/street_canyon.mp4
